@@ -1,0 +1,43 @@
+{
+  "args": {
+    "controls": "no-pathology",
+    "gse6364_controls": "keep",
+    "genes": "maxmean",
+    "batch": "batch_era",
+    "combat": "foldwise",
+    "cv": "loso",
+    "folds": 5,
+    "repeats": 20,
+    "bags": 100,
+    "kmax": 50,
+    "inner_folds": 5,
+    "selectors": "wilcoxon,ig,su,variance",
+    "classifiers": "svm,gbm",
+    "seed": 20261027,
+    "jobs": 16,
+    "max_genes": 0,
+    "drop_batch": "",
+    "name": "loso"
+  },
+  "config": {
+    "selectors": [
+      "wilcoxon",
+      "ig",
+      "su",
+      "variance"
+    ],
+    "classifiers": [
+      "svm",
+      "gbm"
+    ],
+    "n_bags": 100,
+    "k_max": 50,
+    "combat": "foldwise",
+    "batch_col": "batch_era",
+    "seed": 20261027,
+    "inner_folds": 5
+  },
+  "n_arrays": 122,
+  "n_cases": 79,
+  "n_genes": 20848
+}

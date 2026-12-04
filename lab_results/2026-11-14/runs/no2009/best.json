@@ -1,0 +1,31 @@
+{
+  "winner": {
+    "selector": "su",
+    "method": "mean_score",
+    "classifier": "svm",
+    "k_best": 49.0,
+    "auc_best": 0.8239682539682539,
+    "se_best": 0.045147506750116376,
+    "k_1se": 2.0,
+    "auc_1se": 0.7958994708994709,
+    "se_1se": 0.052977550340975,
+    "kuncheva_1se": 0.23507813431251984
+  },
+  "tied_with_leader": [
+    "su/borda/svm",
+    "su/mean_score/svm",
+    "ig/borda/svm",
+    "ig/mean_score/svm",
+    "wilcoxon/borda/svm",
+    "wilcoxon/mean_score/svm",
+    "ig/borda/gbm",
+    "su/borda/gbm"
+  ],
+  "ensemble_vs_single": {
+    "mean_diff": -0.00904100529100529,
+    "t": -0.2519089169025616,
+    "df": 99,
+    "p": 0.8016336795640652,
+    "n_folds": 100
+  }
+}

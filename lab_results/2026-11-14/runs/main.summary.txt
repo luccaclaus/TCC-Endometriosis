@@ -1,0 +1,29 @@
+selector     method classifier  k_best  auc_best  k_1se  auc_1se  se_1se  kuncheva_1se
+wilcoxon mean_score        svm     5.0     0.890    3.0    0.876   0.028         0.405
+      su mean_score        svm    16.0     0.889    4.0    0.867   0.033         0.277
+wilcoxon     single        gbm     5.0     0.877    3.0    0.865   0.031         0.429
+wilcoxon     single        svm     5.0     0.892    2.0    0.864   0.031         0.352
+wilcoxon mean_score        gbm     4.0     0.878    3.0    0.863   0.031         0.405
+      ig      borda        gbm    40.0     0.883    9.0    0.862   0.034         0.328
+      su     single        svm    23.0     0.888    5.0    0.862   0.032         0.244
+wilcoxon      borda        svm    11.0     0.885    2.0    0.862   0.030         0.302
+      ig mean_score        svm    35.0     0.889    5.0    0.860   0.030         0.237
+      ig     single        svm    34.0     0.887    6.0    0.859   0.031         0.168
+      su mean_score        gbm    34.0     0.882   10.0    0.859   0.036         0.367
+      su      borda        svm    30.0     0.883    4.0    0.857   0.035         0.226
+      ig mean_score        gbm    49.0     0.885   11.0    0.857   0.033         0.325
+      su     single        gbm    30.0     0.884    6.0    0.856   0.032         0.263
+      ig     single        gbm    47.0     0.884   10.0    0.856   0.031         0.218
+      ig      borda        svm    25.0     0.885    4.0    0.856   0.031         0.225
+      su      borda        gbm    40.0     0.882    7.0    0.854   0.031         0.303
+wilcoxon      borda        gbm    10.0     0.872    2.0    0.846   0.031         0.302
+variance     single        gbm    50.0     0.832   28.0    0.803   0.040         0.955
+variance      borda        svm    50.0     0.825   27.0    0.799   0.042         0.938
+variance mean_score        svm    50.0     0.829   27.0    0.797   0.041         0.944
+variance     single        svm    50.0     0.830   27.0    0.796   0.042         0.947
+variance mean_score        gbm    50.0     0.831   27.0    0.796   0.042         0.944
+variance      borda        gbm    50.0     0.826   26.0    0.793   0.041         0.930
+
+winner: wilcoxon/mean_score/svm  k = 3  AUC = 0.876  Kuncheva = 0.405  (11 candidates within one SE of the leader)
+winner AUC-PR = 0.934 (SD 0.040; chance = 0.648)
+ensemble vs single (corrected resampled t-test): diff = -0.002, t = -0.25, df = 99, p = 0.800

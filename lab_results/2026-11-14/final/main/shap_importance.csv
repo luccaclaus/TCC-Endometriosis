@@ -1,0 +1,4 @@
+shap_rank,gene,panel_rank,mean_abs_shap,direction
+1,GPAM,2,0.6064497561899787,-1.0
+2,JSRP1,1,0.42937416484174834,1.0
+3,PLD2,3,0.40354084220512765,1.0

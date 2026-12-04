@@ -1,0 +1,6 @@
+svm fitted on 122 training arrays x 3 panel genes; params {'svc__C': 0.1}
+additivity check: max |base + sum(SHAP) - score| = 2.7e-15
+ shap_rank  gene  panel_rank  mean_abs_shap  direction
+         1  GPAM           2          0.606       -1.0
+         2 JSRP1           1          0.429        1.0
+         3  PLD2           3          0.404        1.0

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+geo-extract/data/*
+!geo-extract/data/GSE141549_prepared/
+geo-extract/data/GSE141549_prepared/*
+!geo-extract/data/GSE141549_prepared/README.md
+pipeline/output/

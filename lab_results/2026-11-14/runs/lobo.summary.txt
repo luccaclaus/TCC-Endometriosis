@@ -1,0 +1,5 @@
+
+at the winner of 'main' (wilcoxon/mean_score/svm, k = 3):
+selector     method classifier  k  auc_mean  auc_std  aucpr_mean  aucpr_std  aucpr_chance_mean  aucpr_chance_std  mcc_mean  mcc_std  bacc_mean  bacc_std  sens_mean  sens_std  spec_mean  spec_std  n_folds  kuncheva
+wilcoxon mean_score        svm  3     0.533    0.106       0.618       0.04              0.511              0.08     0.059    0.244       0.53     0.111      0.757     0.061      0.302     0.162        2      -0.0
+wilcoxon     single        svm  3     0.533    0.106       0.618       0.04              0.511              0.08     0.059    0.244       0.53     0.111      0.757     0.061      0.302     0.162        2      -0.0
